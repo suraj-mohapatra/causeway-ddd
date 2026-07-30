@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mb3:menuBars xmlns:mb3="https://causeway.apache.org/applib/layout/menubars/bootstrap3">
+    <mb3:primary>
+        <mb3:menu unreferencedActions="true">
+            <mb3:named>Assets</mb3:named>
+            <mb3:section>
+                <mb3:serviceAction objectType="assets.Assets" id="create"/>
+                <mb3:serviceAction objectType="assets.Assets" id="findBySerialNumber"/>
+                <mb3:serviceAction objectType="assets.Assets" id="listAll"/>
+            </mb3:section>
+        </mb3:menu>
+        <mb3:menu>
+            <mb3:named>Security</mb3:named>
+            <mb3:section>
+                <mb3:serviceAction objectType="causeway.security.LogoutMenu" id="logout"/>
+            </mb3:section>
+        </mb3:menu>
+    </mb3:primary>
+</mb3:menuBars>

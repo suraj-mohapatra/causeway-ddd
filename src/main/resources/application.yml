@@ -1,0 +1,21 @@
+causeway:
+  applib:
+    annotation:
+      action:
+        explicit: true
+spring:
+  datasource:
+    url: jdbc:h2:mem:causeway
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    properties:
+      jakarta:
+        persistence:
+          schema-generation:
+            database:
+              action: create
+            create-source: metadata
+eclipselink:
+  weaving: false
